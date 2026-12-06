@@ -12,18 +12,13 @@
 <body>
 
 <div class="navbar" id="myNavbar">
-  <a href='/' class="active">Home</a>
-  <a href='create'>Post</a>
-  <a href="mailto:r.rajesh@hotmail.ca" title="r.rajesh@hotmail.ca">Contact</a>  
+    <a href='/' class="active">My Personal Blog<span>.</span></a>
+    <a href='create'>Post</a>
+    <a href="mailto:r.rajesh@hotmail.ca" title="r.rajesh@hotmail.ca">Contact</a>  
 </div>
 
 <div class="container">
-<div class="fonthome">My Personal Blog<span>.</span> <br></div>
-<p>Thoughts, notes and articles.</p>  
-
   {% for article in object_list|dictsortreversed:"created_at" %}
-        <hr>
-        <br>
         <div class="article">
             <div class="artbody">
                 <a href="{% url 'detail' article.pk %}">{{ article.title }}</a>

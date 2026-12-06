@@ -2,18 +2,13 @@
 {% block content %}
 {% load static %}
 
-
 <div class="navbar" id="myNavbar">
-  <a href="#" class="active">Delete menu</a>
-  <a href='/'>Home</a>  
+    <a href="#" class="active">Delete menu</a>
+    <a href='/'>Home<span>.</span></a>
+    <a href="mailto:r.rajesh@hotmail.ca" title="r.rajesh@hotmail.ca">Contact</a>  
 </div>
-    
 
 <div class="container">
-<div class="fonthome">My Personal Blog<span>.</span> <br></div>
-<p>Thoughts, notes and articles.</p>  
-<hr>
-<br>
 <div class="article">
 
     <a href="{% url 'detail' article.pk %}">{{ article.title }}

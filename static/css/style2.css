@@ -72,8 +72,9 @@ main {
 }
 
 p {
-  font-size: 18px;
+  font-size: 24px;
   line-height: 28px;
+  background-color: #ffc515;
   color: #1b1815;
 }
 
@@ -260,7 +261,7 @@ p {
 /* The Additions to the original code are below this line */
 
 .container {
-  width: 75%;           
+  width: 70%;           
   margin: 0 auto; 
   color: #f1eae0;
   text-align: justify;
@@ -273,7 +274,7 @@ p {
 .pop
 {
   cursor: pointer;
-  width: 60%;
+  width: 50%;
   border: 15px solid white; 
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
@@ -289,16 +290,9 @@ p {
 
 }
 
-.fonthome {
-    margin-top: 40px;
-    font-family: inherit;
-    font-size: 48px;
-    text-transform: lowercase;
-    letter-spacing: -1px;
-    color: #1b1815;
-}
 
 .article{
+    margin-top: 40px;
     font-family: "Bricolage Grotesque", sans-serif;
     font-size: 24px;
     box-sizing: content-box;
@@ -348,12 +342,6 @@ p {
     letter-spacing: -1px;
     color: #1b1815;
 }
-
-p  {
-	font-size: 32px;
-  text-align: left;
-  letter-spacing: -1px;
-	}
 
 /* The Additions to the original code related to create.html are below this line */
 
@@ -476,37 +464,24 @@ input[type="submit"]:hover
     color: #B19470;
 }
 
-.links {
-	background-color: #123;
-	background-image: linear-gradient(to bottom, #0003, transparent);
-	border-bottom: 1px solid #0003;
-	box-shadow: 0 0 32px #0003;
-	font-size: 2em;
-	font-weight: 300;
-}
-.links > a {
-	color: #9ab;
-	padding: .75em;
-	text-align: center;
-	text-decoration: none;
-	transition: all .5s;
-}
-.links > a:hover {
-	background: #ffffff06;
-	color: #adf;
-}
-.links > .line {
-	background: #68a;
-	height: 1px;
-	pointer-events: none;
-}
-
 /* New Navigation*/
+
 
 .navbar {
   font-family: inherit;
   overflow: hidden;
-  /*background-color: #333;  */
+  /*background-color: #333;*/
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  float: right; 
+}
+
+.navbarnew {
+  display: block;
+  font-family: inherit;
+  overflow: hidden;
+  /*background-color: #333;*/
   position: fixed;
   bottom: 0;
   width: 100%;
@@ -520,7 +495,7 @@ input[type="submit"]:hover
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
-  font-size: 20px;
+  font-size: 24px;
   
 }
 
