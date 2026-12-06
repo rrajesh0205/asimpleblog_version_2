@@ -27,15 +27,10 @@ DEBUG = True
 ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
-    '.ngrok-free.dev',
-    
-    
-    
     ]
 
 CSRF_TRUSTED_ORIGINS = [
     'http://localhost:8000',
-       
 ]
 
 
@@ -89,7 +84,7 @@ WSGI_APPLICATION = 'blog.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'asimpleblog',
+        'NAME': 'asimpleblog_version_2',
         'USER': 'postgres',
         'PASSWORD': 'Longines2',
         'HOST': 'localhost'
