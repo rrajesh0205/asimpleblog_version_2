@@ -1,0 +1,214 @@
+@font-face {
+	font-family: 'HelveticaNeueLTPro';
+    src: url("static/fonts/HelveticaNeueLTPro-Roman.ttf");
+}
+
+
+body {
+    font-family: 'HelveticaNeueLTPro', sans-serif;
+    background-image: url('static/images/background.png');
+	transition: background-color .5s;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+
+  
+  }
+
+.father  {
+  color: #396000;
+	position: absolute;
+	font-size: 48px;
+  left: 50%;
+  top: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.child  {
+	font-size: 20px;
+	position: absolute;
+	left: 95%;
+	top: 55%;
+  	-webkit-transform: translate(-50%, -50%);
+  	transform: translate(-50%, -50%);
+}
+
+h1 {
+  font-size: 64px;
+  color: #396000;
+  
+}
+
+
+.new_container {
+  font-family: 'HelveticaNeueLTPro', sans-serif;
+  font-size: 48px;
+  font-style: bold;
+  color:#396000;	
+  
+}
+
+p  {
+	font-size: 32px;
+	}
+  
+.span_white
+{
+  color:#396000;;
+}
+
+.span_white:hover
+{
+	color:#DAB716;
+}
+
+.span_yellow
+{
+	color:#DAB716;
+}
+span
+{
+	color: #DAB716;
+}
+
+a:link, 
+a:visited{
+  color:#DAB716;
+	text-decoration: none;
+}
+a:hover{
+	color:#396000;	
+}
+
+img.center {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	}
+
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  /*background-color: #396000;*/
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 26px;
+  color: #396000;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  background-color:#DAB716;
+  color:whitesmoke;
+}
+
+.sidenav a.active {
+  background-color:#DAB716;
+  color: #396000;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 0px;
+  padding: 8px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+#main {
+  transition: margin-left .5s;
+  padding: 16px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+
+ul
+{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* The Additions */
+
+
+.pop
+{
+  /*border: 1px solid #000 ;
+  border-radius: 15%;
+  width: 200px;
+  height: 200px;*/
+  cursor: pointer;
+  width: 50%;
+  
+  border: 10px solid white; 
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+}
+
+.popup
+{
+  width: 75%;
+  border: 15px solid white; box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+
+}
+
+.fonthome {
+    font-family: 'HelveticaNeueLTPro', sans-serif;
+    font-size: 72px;
+    color: red;
+
+  
+}
+
+
+/* The Modifications */
+  
+.container {
+    width: 100%;           
+    margin: 0 auto; 
+    color: #396000;
+    text-align: justify;
+    position: relative;
+    left: 22%;  
+}
+
+.article{
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    box-sizing: content-box;
+    width: 50%;    
+    text-align: justify;
+    text-transform: uppercase;
+    padding: 50px; 
+    border: 10px solid  #000000;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
+    -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
+    -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+    /*border: 5px solid #ffc515;*/
+    
+}

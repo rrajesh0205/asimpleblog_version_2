@@ -1,0 +1,140 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="static/css/style2.css" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="static/css/jquery.fancybox.min.css" media="screen" />
+</head>
+<body>
+
+<!--    Made by Erik Terwan    -->
+<!--   24th of November 2015   -->
+<!--        MIT License        -->
+<nav role="navigation">
+  <div id="menuToggle">
+    <!--
+    A fake / hidden checkbox is used as click reciever,
+    so you can use the :checked selector on it.
+    -->
+    <input type="checkbox" id="menuCheckbox" />
+    
+    <!--
+    Some spans to act as a hamburger.
+    
+    They are acting like a real hamburger,
+    not that McDonalds stuff.
+    -->
+    <span></span>
+    <span></span>
+    <span></span>
+    
+    <!--
+    Too bad the menu has to be inside of the button
+    but hey, it's pure CSS magic.
+    -->
+    <ul id="menu">
+      <!-- 
+      We can use a label here to close upon click (when doing same page navigation), this
+      does require a slight bit of JS.
+      -->
+      <li>
+        <a href='/' class="active">home</a>
+      </li>
+            
+      <li>
+        <a href="mailto:r.rajesh@hotmail.ca" title="r.rajesh@hotmail.ca">e-mail</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+<div class="container">
+<div class="fonthome">My Personal Blog<span>.</span> <br></div>
+<p>Thoughts, notes and articles.</p>  
+
+  
+        <hr>
+        <br>
+        <div class="article">
+            <div class="artbody">
+                <a href="{% url 'detail' article.pk %}">{{ article.title }}</a>
+            </div>
+            <hr>
+                <div class="artbodynew">
+                    {{ article.body }}
+                </div>
+                <br>
+            
+            
+                
+            {% if article.img.url != Null %}
+                <center> <div class="imagediv">
+                    <a href={{article.img.url}} data-fancybox data-caption="..">
+	                <img class='pop' src={{article.img.url}} alt="" />
+                    </a>
+                    
+                </center>
+            {% endif %}
+            
+            <hr>
+            <div class="article1">
+                Posted on : {{ article.created_at }}
+                {% if article.updated_at != article.created_at %}
+                Post updated on : {{ article.updated_at }}
+                {% endif %}
+                <hr>
+                <a href="{% url 'article_edit' article.pk %}" class="tooltipedit"> Edit this post.
+                <img src="{% static 'edit.png' %}" width = "16" height = "16"/></a>
+                    &nbsp;&nbsp;&nbsp;&nbsp;
+                <hr>
+                <a href="{% url 'delete' article.pk %}" class="tooltipedit" > Delete this post.
+                <img src="{% static 'trash.png' %}" width = "16" height = "16"/></a>
+                <hr>
+            </div>
+           
+
+
+
+        </div>
+  
+  
+</div>
+</div>  
+{% endblock %}
+
+
+
+
+
+
+</div>
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="{% static 'jquery.fancybox.min.js' %}"></script>
+<script src="{% static 'css/script.js' %}"></script>
+
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+  document.getElementById("main").style.marginLeft = "250px";
+  document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+  document.getElementById("main").style.marginLeft= "0";
+  document.body.style.backgroundColor = "white";
+}
+</script>
+   
+</body>
+</html> 
