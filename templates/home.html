@@ -11,17 +11,27 @@
 </head>
 <body>
 
-<div class="navbar" id="myNavbar">
-    <a href='/' class="active">My Personal Blog<span>.</span></a>
-    <a href='create'>Post</a>
-    <a href="mailto:r.rajesh@hotmail.ca" title="r.rajesh@hotmail.ca">Contact</a>  
-</div>
+<header class="site-header">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href='/' aria-label="Fonting home"
+          ><img src="/static/letter-r.png" width="56" height="56" alt="" /><span class="wordmark-text"></span></a>
+        <div class="nav-links">
+          <a href='/' class="nav-links">Home.</a>
+          <a href='create' class="nav-links">Post.</a>
+          <a href="mailto:r.rajesh@hotmail.ca" title="r.rajesh@hotmail.ca" class="nav-links">Contact.</a>  
+        </div>
+      </nav>
+      <nav>
+            <hr>
+            <hr>
+      </nav>
+</header>
 
 <div class="container">
   {% for article in object_list|dictsortreversed:"created_at" %}
         <div class="article">
             <div class="artbody">
-                <a href="{% url 'detail' article.pk %}">{{ article.title }}</a>
+                <a class="arttitle" href="{% url 'detail' article.pk %}">{{ article.title }}</a>
             </div>
             <hr>
                 <div class="artbodynew">

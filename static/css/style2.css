@@ -17,8 +17,7 @@ body {
   /*min-height: 100vh;*/
   margin: 0 auto;
   padding: 0;
-
-}
+  }
 
 span
 {
@@ -32,20 +31,19 @@ span
 
 a:link
 {
-  color: #1b1815;
+  color:#f1eae0;
   text-decoration: none;
 }
 
 a:active
 {
-  cursor: pointer;
   transform: scale(0.98);
 }
 
 a:hover{
-    background: #DAB716;
-    /*text-decoration-line: overline underline;
-    text-decoration-style: wavy;*/
+    background-color:  #DAB716;  
+    /*color:#f1eae0;  */
+    
 }
 
 img.center {
@@ -73,8 +71,6 @@ main {
 
 p {
   font-size: 24px;
-  line-height: 28px;
-  background-color: #ffc515;
   color: #1b1815;
 }
 
@@ -264,7 +260,6 @@ p {
   width: 70%;           
   margin: 0 auto; 
   color: #f1eae0;
-  text-align: justify;
   max-width: 1200px;
   
 
@@ -296,7 +291,6 @@ p {
     font-family: "Bricolage Grotesque", sans-serif;
     font-size: 24px;
     box-sizing: content-box;
-    text-align: justify;
     padding: 100px; 
     /*border: 15px solid white;*/
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
@@ -323,6 +317,7 @@ p {
     font-family: "Bricolage Grotesque", sans-serif;
     font-size: 26px;
     letter-spacing: -1px;
+    color: #1b1815;
     
     
   }
@@ -347,13 +342,14 @@ p {
 
 input[type="text"]
 {
+    margin-top: 5px;
     width: 100%;
     font-size: 24px;
     font-weight: 400;
-    height: 25px;
+    height: 50px;
     text-align: left;
     font-family: inherit;
-    margin-top: 5px;
+    
     
 }
 
@@ -363,6 +359,7 @@ textarea
     width: 100%;
     font-size: 24px;
     font-weight: 400;
+    height: 250 px;
     text-align: left;
     font-family: inherit;
     white-space: pre-line; 
@@ -491,7 +488,6 @@ input[type="submit"]:hover
 .navbar a {
   float: right;
   display: block;
-  color: #1b1815;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
@@ -536,4 +532,108 @@ input[type="submit"]:hover
     text-align: left;
   }
 
+}
+
+
+/* New Navigation*/
+
+/* ---------- Header ---------- */
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  z-index: 20;
+  padding: 8px 16px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--small);
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 12px;
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: saturate(1.8) blur(20px);
+  backdrop-filter: saturate(1.8) blur(20px);
+  border-bottom: 1px solid var(--rule);
+}
+.nav {
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+  background-color: #1b1815;
+  color:antiquewhite;
+  
+}
+.wordmark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.wordmark img {
+  margin-left: 5px;
+  border-radius: var(--r-tag);
+  padding: 15px;
+}
+.nav-links {
+  padding: 22px;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 24px;
+  
+}
+
+.nav-links > a:not(.button):hover {
+  background-color: #ffc515;
+  color: #1b1815;
+  padding: 22px;
+  margin: 0;
+}
+@media (max-width: 734px) {
+  .nav {
+    height: 52px;
+  }
+  .nav-links {
+    gap: 20px;
+  }
+}
+
+a.arttitle:link
+{
+color: #1b1815;
+}
+
+a.arttitle:hover
+{
+
+background-color: #DAB716;  
+color: #1b1815;
+}
+
+a.tooltipedit:link{
+color: #1b1815;
+}
+
+a.tooltipedit:hover
+{
+background-color: #DAB716;  
+color: #1b1815;
+}
+
+a.delactive:hover
+{
+  cursor: not-allowed;
 }
