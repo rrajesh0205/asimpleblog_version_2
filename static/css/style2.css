@@ -29,7 +29,7 @@ span
 	color: #DAB716;
 }
 
-a:link
+a:link, a:visited
 {
   color:#f1eae0;
   text-decoration: none;
@@ -38,12 +38,6 @@ a:link
 a:active
 {
   transform: scale(0.98);
-}
-
-a:hover{
-    background-color:  #DAB716;  
-    /*color:#f1eae0;  */
-    
 }
 
 img.center {
@@ -585,7 +579,15 @@ input[type="submit"]:hover
   margin-left: 5px;
   border-radius: var(--r-tag);
   padding: 15px;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
 }
+
+.wordmark img:hover {
+  filter: invert(1);
+  
+}
+
 .nav-links {
   padding: 22px;
   font-family: inherit;
