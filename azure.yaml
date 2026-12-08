@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: asimpleblog-version-2
+metadata:
+    template: azd-init@1.40.1
+services:
+    asimpleblog-version-2:
+        project: .
+        host: containerapp
+        language: python
+resources:
+    asimpleblog:
+        type: db.postgres
+    asimpleblog-version-2:
+        type: host.containerapp
+        uses:
+            - asimpleblog
+        port: 80
+        docker:
+        path: ./Dockerfile
+        remoteBuild: true
+

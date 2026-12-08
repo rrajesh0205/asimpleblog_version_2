@@ -4,3 +4,4 @@ venv/
 **/__pycache__/
 .prisma-composer/
 .alchemy/
+.azure

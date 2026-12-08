@@ -599,10 +599,13 @@ input[type="submit"]:hover
 }
 
 .nav-links > a:not(.button):hover {
-  background-color: #ffc515;
+    filter: invert(1);
+
+ 
+/*  background-color: #ffc515;
   color: #1b1815;
   padding: 22px;
-  margin: 0;
+  margin: 0;*/
 }
 @media (max-width: 734px) {
   .nav {
