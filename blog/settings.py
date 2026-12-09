@@ -34,6 +34,7 @@ ALLOWED_HOSTS = [
 
 CSRF_TRUSTED_ORIGINS = [
     'http://localhost:8000',
+    'https://asimpleblog-version-2new.vercel.app/'
 ]
 
 
