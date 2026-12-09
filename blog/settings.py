@@ -29,7 +29,7 @@ ALLOWED_HOSTS = [
     'http://127.0.0.1:8000/',
     'asimpleblogversion2-git-main-rajesh-a5be.vercel.app',
     'asimpleblogversion2.vercel.app',
-    'https://asimpleblog-version-2new.vercel.app/
+    'https://asimpleblog-version-2new.vercel.app/'
     ]
 
 CSRF_TRUSTED_ORIGINS = [
