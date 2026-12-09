@@ -7,8 +7,7 @@
 
 body {
   font-family: "Funnel Display", sans-serif;
-  background: white;
-  color: #f1eae0;
+  background:#F4F0EB;
 	transition: background-color .5s;
   background-size: cover;
   background-position: center center;
@@ -31,6 +30,10 @@ span
 
 a:link, a:visited
 {
+  
+
+
+
   color:#f1eae0;
   text-decoration: none;
 }
@@ -250,16 +253,6 @@ p {
 
 /* The Additions to the original code are below this line */
 
-.container {
-  width: 70%;           
-  margin: 0 auto; 
-  color: #f1eae0;
-  max-width: 1200px;
-  
-
-
-}
-
 .pop
 {
   cursor: pointer;
@@ -279,20 +272,32 @@ p {
 
 }
 
+.container {
+  width: 70%;           
+  margin: 0 auto; 
+  background: #F4F0EB;
+  /*max-width: 1200px;*/
+  
+
+
+}
+
+
 
 .article{
-    margin-top: 40px;
+    width:50%;
+    margin: 0 auto; 
     font-family: "Bricolage Grotesque", sans-serif;
     font-size: 24px;
     box-sizing: content-box;
     padding: 100px; 
-    /*border: 15px solid white;*/
+    border: 15px solid white;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
-    background: #f1eae0;
+    background:#F5EECD;
     color: #1b1815;
-        background:
+        /*background:
     linear-gradient(#1b1815, #1b1815) left top / 35px 2px no-repeat,
         linear-gradient(#1b1815, #1b1815) left top / 2px 35px no-repeat,
 
@@ -304,14 +309,16 @@ p {
 
         linear-gradient(#1b1815, #1b1815) right bottom / 35px 2px no-repeat,
         linear-gradient(#1b1815, #1b1815) right bottom / 2px 35px no-repeat;
-
+*/
 }
 
 .artbody{
     font-family: "Bricolage Grotesque", sans-serif;
-    font-size: 26px;
+    font-size: 28px;
+    font-weight: bold;
     letter-spacing: -1px;
     color: #1b1815;
+    
     
     
   }
@@ -561,7 +568,7 @@ input[type="submit"]:hover
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 100px;
+  height: 64px;
   background-color: #1b1815;
   color:antiquewhite;
   
@@ -589,24 +596,20 @@ input[type="submit"]:hover
 }
 
 .nav-links {
-  padding: 22px;
-  font-family: inherit;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 18px;
+  padding: 12px;
   display: flex;
   align-items: center;
-  gap: 32px;
-  font-size: 24px;
-  
+  gap: 12px;     
 }
 
 .nav-links > a:not(.button):hover {
-    filter: invert(1);
-
- 
-/*  background-color: #ffc515;
-  color: #1b1815;
-  padding: 22px;
-  margin: 0;*/
+  text-decoration: underline;
+  text-underline-offset: 14px;
+  text-decoration-color:#ffc515;
 }
+
 @media (max-width: 734px) {
   .nav {
     height: 52px;
@@ -623,9 +626,10 @@ color: #1b1815;
 
 a.arttitle:hover
 {
+text-decoration: underline;
+text-underline-offset: 20px;
+text-decoration-color:#ffc515;
 
-background-color: #DAB716;  
-color: #1b1815;
 }
 
 a.tooltipedit:link{
@@ -634,8 +638,9 @@ color: #1b1815;
 
 a.tooltipedit:hover
 {
-background-color: #DAB716;  
-color: #1b1815;
+text-decoration: underline;
+text-underline-offset: 14px;
+text-decoration-color:#ffc515;
 }
 
 a.delactive:hover
