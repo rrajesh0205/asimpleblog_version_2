@@ -22,19 +22,17 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SECRET_KEY = 'i6p-argm8ug_ibfa^(y95+^e*a3_jhh++gf+qyn0r=dg552mhs'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = [
     'localhost',
     'http://127.0.0.1:8000/',
-    'asimpleblogversion2-git-main-rajesh-a5be.vercel.app',
-    'asimpleblogversion2.vercel.app',
-    'asimpleblog-version-2new.vercel.app'
+    
     ]
 
 CSRF_TRUSTED_ORIGINS = [
     'http://localhost:8000',
-    'https://asimpleblog-version-2new.vercel.app/'
+    
 ]
 
 
@@ -139,4 +137,4 @@ MEDIA_URL = '/media/'
 
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'
-STATICFILES_STORAGE = 'django.contrib.staticfiles.storage.StaticFilesStorage'
+

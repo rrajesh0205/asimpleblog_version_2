@@ -257,7 +257,7 @@ p {
 {
   cursor: pointer;
   width: 50%;
-  border: 15px solid white; 
+  border: 1rem solid white; 
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
@@ -285,13 +285,13 @@ p {
 
 
 .article{
-    width:50%;
+    width:45%;
     margin: 0 auto; 
     font-family: "Bricolage Grotesque", sans-serif;
     font-size: 24px;
     box-sizing: content-box;
     padding: 100px; 
-    border: 15px solid white;
+    border: 1rem solid white; 
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
@@ -447,12 +447,6 @@ input[type="submit"]:hover
     border: 5px solid #ffc515;*/
 }
 
-.tooltipedit
-{
-  font-size: 18px;
-  letter-spacing: -1px;
-  color: #B19470;
-}
 
 .article1
 {
@@ -632,15 +626,73 @@ text-decoration-color:#ffc515;
 
 }
 
-a.tooltipedit:link{
+a.arttitlemenu:link
+{
+font-family: "Bricolage Grotesque", sans-serif;
+font-size: 16px;
+font-weight: 400;
 color: #1b1815;
+float:right;
+}
+
+a.arttitlemenu:hover
+{
+text-decoration: underline;
+text-underline-offset: 20px;
+text-decoration-color:#ffc515;
+
+}
+
+.tooltipedit
+{
+  font-size: 18px;
+  letter-spacing: -1px;
+}
+
+.tooltipedit img {
+  text-decoration: none;
+  
+}
+
+.tooltipedit img:hover {
+  border-color: #ffc515;  
+}
+
+a.tooltipedit:link{
+    color: #1b1815;
+    text-decoration: underline;
+    text-underline-offset: 14px;
+    text-decoration-color:#ffc515;
+    appearance: none;
+    /*background-color: #000000;*/
+    border: 2px solid  #1b1815;
+    border-radius: 15px;
+    box-sizing: border-box;
+    color:#1b1815;
+    cursor: pointer;
+    display: inline-block;
+    line-height: normal;
+    margin: 0;
+    min-height: 30px;
+    min-width: 0;
+    outline: none;
+    padding: 16px 24px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    width: 25%;
+    will-change: transform;
+    
 }
 
 a.tooltipedit:hover
 {
-text-decoration: underline;
-text-underline-offset: 14px;
-text-decoration-color:#ffc515;
+    text-decoration: underline;
+    text-underline-offset: 14px;
+    text-decoration-color:#ffc515;
 }
 
 a.delactive:hover
