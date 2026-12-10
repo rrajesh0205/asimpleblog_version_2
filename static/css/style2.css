@@ -662,32 +662,6 @@ text-decoration-color:#ffc515;
 
 a.tooltipedit:link{
     color: #1b1815;
-    text-decoration: underline;
-    text-underline-offset: 14px;
-    text-decoration-color:#ffc515;
-    appearance: none;
-    /*background-color: #000000;*/
-    border: 2px solid  #DAB716;  
-    border-radius: 15px;
-    box-sizing: border-box;
-    color:#1b1815;
-    cursor: pointer;
-    display: inline-block;
-    line-height: normal;
-    margin: 0;
-    min-height: 30px;
-    min-width: 0;
-    outline: none;
-    padding: 16px 24px;
-    text-align: center;
-    text-decoration: none;
-    transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
-    user-select: none;
-    -webkit-user-select: none;
-    touch-action: manipulation;
-    width: 25%;
-    will-change: transform;
-    
 }
 
 a.tooltipedit:hover
