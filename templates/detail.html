@@ -26,7 +26,7 @@
       </nav>
 </header>
     
-<div class="container">
+        <br>
         <div class="article">
             <div class="artbody">
                 <a class="arttitle" href="{% url 'detail' article.pk %}">{{ article.title }}</a>
@@ -55,14 +55,14 @@
                 Post updated on : {{ article.updated_at }}
                 {% endif %}
                 <hr>
-                <a href="{% url 'article_edit' article.pk %}" class="tooltipedit"> Edit this post.
+                <a class="tooltipedit" href="{% url 'article_edit' article.pk %}" class="tooltipedit" abbr title="This is some extra text"> Edit this post. &nbsp; &nbsp;
                 <img src="{% static 'edit.png' %}" width = "16" height = "16"/></a>
-                    &nbsp;&nbsp;&nbsp;&nbsp;
-                <hr>
-                <a href="{% url 'delete' article.pk %}" class="tooltipedit" > Delete this post.
+                    &nbsp;&nbsp;&nbsp;&nbsp; 
+                <a class="tooltipedit" href="{% url 'delete' article.pk %}" > Delete this post. &nbsp; &nbsp;
                 <img src="{% static 'trash.png' %}" width = "16" height = "16"/></a>
                 <hr>
             </div>
+
            
 
 
@@ -70,7 +70,7 @@
         </div>
   
   
-</div>
+
 </div>  
 {% endblock %}
 
