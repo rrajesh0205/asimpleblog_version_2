@@ -586,12 +586,18 @@ input[type="submit"]:hover
 }
 
 .nav-links {
+  color:#F4F0EB;
   font-family: "Bricolage Grotesque", sans-serif;
   font-size: 18px;
   padding: 12px;
   display: flex;
   align-items: center;
   gap: 12px;     
+}
+
+a.nav-links:link, a.nav-links:visited
+{
+  color:#F4F0EB;
 }
 
 .nav-links > a:not(.button):hover {
