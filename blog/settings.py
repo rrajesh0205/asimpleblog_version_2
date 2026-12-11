@@ -87,7 +87,8 @@ DATABASES = {
         'NAME': 'asimpleblog_version_2',
         'USER': 'postgres',
         'PASSWORD': 'Longines2',
-        'HOST': 'localhost'
+        'HOST': 'localhost',
+        'PORT': '8000'
     }
 }
 
@@ -135,4 +136,3 @@ MEDIA_URL = '/media/'
 
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'
-
