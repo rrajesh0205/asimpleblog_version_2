@@ -26,6 +26,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     'localhost',
+    '127.0.0.1',
     'asimpleblog-version-2new.vercel.app'
     ]
 
@@ -88,7 +89,7 @@ DATABASES = {
         'USER': 'postgres',
         'PASSWORD': 'Longines2',
         'HOST': 'localhost',
-        'PORT': '8000'
+        'PORT': '5432'
     }
 }
 
