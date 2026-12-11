@@ -1,14 +1,14 @@
 @font-face {
-	font-family: 'HelveticaNeueLTPro';
-    src: url("../HelveticaNeueLTPro-Roman.ttf");
+  font-family: "HelveticaNeueLTPro";
+  src: url("../HelveticaNeueLTPro-Roman.ttf");
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap");
 
 body {
   font-family: "Funnel Display", sans-serif;
-  background:#F4F0EB;
-	transition: background-color .5s;
+  background: #f4f0eb;
+  transition: background-color 0.5s;
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -16,34 +16,31 @@ body {
   /*min-height: 100vh;*/
   margin: 0 auto;
   padding: 0;
-  }
+}
 
-span
-{
+span {
   color: #ffc515;
 }
 
-.fullstopcolor
-{
-	color: #DAB716;
+.fullstopcolor {
+  color: #dab716;
 }
 
-a:link, a:visited
-{
+a:link,
+a:visited {
   color: #1b1815;
   text-decoration: none;
 }
 
-a:active
-{
+a:active {
   transform: scale(0.98);
 }
 
 img.center {
-	display: block;
-	margin-left: auto;
-	margin-right: auto;
-	}
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
 
 /*
  * Made by Erik Terwan
@@ -73,93 +70,84 @@ p {
 
 /* Menu code starts here */
 
-#menuToggle
-{
+#menuToggle {
   display: block;
   /* You can also use relative/absolute here if you want to stay on the top */
   position: fixed;
   top: 50px;
   left: 50px;
-  
+
   z-index: 1;
-  
+
   -webkit-user-select: none;
   user-select: none;
 }
 
-#menuToggle a
-{
+#menuToggle a {
   text-decoration: none;
   /*color: white;*/
-  
+
   transition: color 0.3s ease;
   font-size: 32px;
-  background:#f1eae0;
+  background: #f1eae0;
   color: #1b1815;
   padding: 10px 10px 10px 25px;
-  letter-spacing: -1px;  
+  letter-spacing: -1px;
   display: block;
   transition: 0.3s;
 }
 
-#menuToggle a:hover
-{
-  
-  background: #C5B358;
-  color: #F5EECD;
+#menuToggle a:hover {
+  background: #c5b358;
+  color: #f5eecd;
 }
 
-#menuToggle input
-{
+#menuToggle input {
   display: block;
   width: 40px;
   height: 32px;
   position: absolute;
   top: -7px;
   left: -5px;
-  background:#f1eae0;
+  background: #f1eae0;
   color: #f1eae0;
   cursor: pointer;
-  
+
   opacity: 0; /* hide this */
   z-index: 2; /* and place it over the hamburger */
-  
+
   -webkit-touch-callout: none;
 }
-
 
 /*
  * Just a quick hamburger
  */
-#menuToggle span
-{
+#menuToggle span {
   display: block;
   width: 33px;
 
   height: 4px;
-  background:#f1eae0;
+  background: #f1eae0;
   margin-bottom: 5px;
   position: relative;
   border-radius: 3px;
   z-index: 1;
   transform-origin: 4px 0px;
-  transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
-              background 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
-              opacity 0.55s ease;
+  transition:
+    transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+    background 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+    opacity 0.55s ease;
 }
 
-#menuToggle:hover span  
-{
-  background: #C5B358;
+#menuToggle:hover span {
+  background: #c5b358;
 }
 
-#menuToggle span:first-child
-{
+#menuToggle span:first-child {
   transform-origin: 0% 0%;
 }
 
-#menuToggle span:nth-last-child(2)
-{
+#menuToggle span:nth-last-child(2) {
   transform-origin: 0% 100%;
 }
 
@@ -167,8 +155,7 @@ p {
  * Transform all the slices of hamburger
  * into a crossmark.
  */
-#menuToggle input:checked ~ span
-{
+#menuToggle input:checked ~ span {
   opacity: 1;
   transform: rotate(45deg) translate(-2px, -1px);
   /*background: white;*/
@@ -177,8 +164,7 @@ p {
 /*
  * But let's hide the middle one.
  */
-#menuToggle input:checked ~ span:nth-last-child(3)
-{
+#menuToggle input:checked ~ span:nth-last-child(3) {
   opacity: 0;
   transform: rotate(0deg) scale(0.2, 0.2);
 }
@@ -186,8 +172,7 @@ p {
 /*
  * Ohyeah and the last one should go the other direction
  */
-#menuToggle input:checked ~ span:nth-last-child(2)
-{
+#menuToggle input:checked ~ span:nth-last-child(2) {
   transform: rotate(-45deg) translate(0, -1px);
 }
 
@@ -196,8 +181,7 @@ p {
  * at the top left of the screen
  */
 
-#menu
-{
+#menu {
   font-size: 32px;
   position: absolute;
   max-width: 400px;
@@ -214,27 +198,18 @@ p {
   /* to stop flickering of text in safari */
   transform-origin: 0% 0%;
   transform: translate(-100%, 0);
-  transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0);
+  transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1);
 }
 
-
-
-#menu li
-{
+#menu li {
   padding: 1px 0;
-  
 }
 
-#menu li label
-{
+#menu li label {
   cursor: pointer;
-  
-  
-        
 }
 
-#menu li label:active
-{
+#menu li label:active {
   cursor: pointer;
   transform: scale(0.98);
 }
@@ -242,143 +217,117 @@ p {
 /*
  * And let's slide it in from the left
  */
-#menuToggle input:checked ~ ul
-{
+#menuToggle input:checked ~ ul {
   transform: none;
 }
 
 /* The Additions to the original code are below this line */
 
-.pop
-{
+.pop {
   cursor: pointer;
   width: 50%;
-  border: 1rem solid white; 
+  border: 1rem solid white;
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   background:
     linear-gradient(#1b1815, #1b1815) left top / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) left top / 2px 35px no-repeat,
-
-        linear-gradient(#1b1815, #1b1815) right top / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) right top / 2px 35px no-repeat,
-
-        linear-gradient(#1b1815, #1b1815) left bottom / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) left bottom / 2px 35px no-repeat,
-
-        linear-gradient(#1b1815, #1b1815) right bottom / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) right bottom / 2px 35px no-repeat;
+    linear-gradient(#1b1815, #1b1815) left top / 2px 35px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right top / 35px 2px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right top / 2px 35px no-repeat,
+    linear-gradient(#1b1815, #1b1815) left bottom / 35px 2px no-repeat,
+    linear-gradient(#1b1815, #1b1815) left bottom / 2px 35px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right bottom / 35px 2px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right bottom / 2px 35px no-repeat;
 }
 
-.popup
-{
+.popup {
   width: 75%;
-  border: 15px solid white; box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  border: 15px solid white;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
-
 }
 
 .container {
-  width: 70%;           
-  margin: 0 auto; 
-  background: #F4F0EB;
+  width: 70%;
+  margin: 0 auto;
+  background: #f4f0eb;
   /*max-width: 1200px;*/
-  
-
-
 }
 
-
-
-.article{
-    width:45%;
-    margin: 0 auto; 
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-size: 24px;
-    box-sizing: border-box;
-    padding: 5%; 
-    border: 1rem solid white; 
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
-    -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
-    -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
-    /*background:#DED6C1;*/
-    color: #1b1815;
-        background:
+.article {
+  width: 60%;
+  margin: 0 auto;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 24px;
+  box-sizing: border-box;
+  padding: 5%;
+  border: 1rem solid white;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  /*background:#DED6C1;*/
+  color: #1b1815;
+  background:
     linear-gradient(#1b1815, #1b1815) left top / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) left top / 2px 35px no-repeat,
-
-        linear-gradient(#1b1815, #1b1815) right top / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) right top / 2px 35px no-repeat,
-
-        linear-gradient(#1b1815, #1b1815) left bottom / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) left bottom / 2px 35px no-repeat,
-
-        linear-gradient(#1b1815, #1b1815) right bottom / 35px 2px no-repeat,
-        linear-gradient(#1b1815, #1b1815) right bottom / 2px 35px no-repeat;
-
+    linear-gradient(#1b1815, #1b1815) left top / 2px 35px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right top / 35px 2px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right top / 2px 35px no-repeat,
+    linear-gradient(#1b1815, #1b1815) left bottom / 35px 2px no-repeat,
+    linear-gradient(#1b1815, #1b1815) left bottom / 2px 35px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right bottom / 35px 2px no-repeat,
+    linear-gradient(#1b1815, #1b1815) right bottom / 2px 35px no-repeat;
 }
 
-.artbody{
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-size: 28px;
-    font-weight: bold;
-    letter-spacing: -1px;
-    color: #1b1815;
-    
-    
-    
-  }
+.artbody {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  color: #1b1815;
+}
 
+.artbodynew {
+  font-family: inherit;
+  font-size: 26px;
+  letter-spacing: -1px;
+  white-space: pre-line;
+  margin-top: -30px;
+}
 
-.artbodynew{
-    font-family: inherit;
-    font-size: 26px;
-    letter-spacing: -1px;
-    white-space: pre-line;
-    margin-top: -30px;
-    }
-
-.article1{
-    font-family: inherit;
-    font-size: 26px;
-    letter-spacing: -1px;
-    color: #1b1815;
+.article1 {
+  font-family: inherit;
+  font-size: 26px;
+  letter-spacing: -1px;
+  color: #1b1815;
 }
 
 /* The Additions to the original code related to create.html are below this line */
 
-input[type="text"]
-{
-    margin-top: 5px;
-    width: 100%;
-    font-size: 24px;
-    font-weight: 400;
-    height: 50px;
-    text-align: left;
-    font-family: inherit;
-    
-    
+input[type="text"] {
+  margin-top: 5px;
+  width: 100%;
+  font-size: 24px;
+  font-weight: 400;
+  height: 50px;
+  text-align: left;
+  font-family: inherit;
 }
 
-textarea
-{
-    margin-top: 5px;
-    width: 100%;
-    font-size: 24px;
-    font-weight: 400;
-    height: 250 px;
-    text-align: left;
-    font-family: inherit;
-    white-space: pre-line; 
-    
+textarea {
+  margin-top: 5px;
+  width: 100%;
+  font-size: 24px;
+  font-weight: 400;
+  height: 250 px;
+  text-align: left;
+  font-family: inherit;
+  white-space: pre-line;
 }
 
-
-button[type="submit"]
-{ 
-  display: inline-block;  
+button[type="submit"] {
+  display: inline-block;
   height: 100px;
   width: 100%;
   margin-top: 20px;
@@ -390,35 +339,7 @@ button[type="submit"]
   background: #000;
   border: 2px solid #000;
   background-color: #000;
-  color: white;  
-  margin-right: 4px;
-  margin-bottom: 4px;
-  letter-spacing: -1px;
-  -webkit-border-radius: 1px;
-  -moz-border-radius: 1px;
-  -ms-border-radius: 1px;
-  border-radius: 1px;
-  -webkit-transition: 0.5s;
-  -o-transition: 0.5s;
-  transition: 0.5s;
-  
-}
-
-input[type="submit"]
-{
-  display: inline-block;  
-  height: 100px;
-  width: 100%;
-  margin-top: 20px;
-  font-family: inherit;
-  font-size: 48px;
-  font-weight: bold;
-  line-height: 100px;
-  text-align: center;
-  background: #000;
-  border: 2px solid #000;
-  background-color: #000;
-  color: white;  
+  color: white;
   margin-right: 4px;
   margin-bottom: 4px;
   letter-spacing: -1px;
@@ -431,41 +352,62 @@ input[type="submit"]
   transition: 0.5s;
 }
 
-button[type="submit"]:hover
-{   
+input[type="submit"] {
+  display: inline-block;
+  height: 100px;
+  width: 100%;
+  margin-top: 20px;
+  font-family: inherit;
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 100px;
+  text-align: center;
+  background: #000;
+  border: 2px solid #000;
   background-color: #000;
-  color: #DAB716;
+  color: white;
+  margin-right: 4px;
+  margin-bottom: 4px;
+  letter-spacing: -1px;
+  -webkit-border-radius: 1px;
+  -moz-border-radius: 1px;
+  -ms-border-radius: 1px;
+  border-radius: 1px;
+  -webkit-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s;
 }
 
-input[type="submit"]:hover
-{   
+button[type="submit"]:hover {
   background-color: #000;
-  color: #DAB716;
+  color: #dab716;
+}
+
+input[type="submit"]:hover {
+  background-color: #000;
+  color: #dab716;
 }
 
 .createcontainer {
-    font-size: 16px;
-    /*box-sizing: content-box;**/
-    text-align:justify;  
-    padding: 50px; 
-    /*border: 15px solid #C5C598;
+  font-size: 16px;
+  /*box-sizing: content-box;**/
+  text-align: justify;
+  padding: 50px;
+  /*border: 15px solid #C5C598;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
     border: 5px solid #ffc515;*/
 }
 
-
-.article1
-{
-    font-size: 18px;
-    font-weight: 500;
-    letter-spacing: -1px;
-    color: #B19470;
+.article1 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  color: #b19470;
 }
 
 /* New Navigation*/
-
 
 .navbar {
   font-family: inherit;
@@ -474,7 +416,7 @@ input[type="submit"]:hover
   position: fixed;
   bottom: 0;
   width: 100%;
-  float: right; 
+  float: right;
 }
 
 .navbarnew {
@@ -485,7 +427,7 @@ input[type="submit"]:hover
   position: fixed;
   bottom: 0;
   width: 100%;
-  float: right; 
+  float: right;
 }
 
 .navbar a {
@@ -495,20 +437,17 @@ input[type="submit"]:hover
   padding: 14px 16px;
   text-decoration: none;
   font-size: 24px;
-  
 }
 
 .navbar a:hover {
-  background-color:#ffc515;
-  color:whitesmoke;
-
+  background-color: #ffc515;
+  color: whitesmoke;
 }
 
 .navbar a.active {
-  background-color:white;
+  background-color: white;
   color: #ffc515;
   cursor: default;
-
 }
 
 .navbar .icon {
@@ -516,7 +455,9 @@ input[type="submit"]:hover
 }
 
 @media screen and (max-width: 600px) {
-  .navbar a:not(:first-child) {display: none;}
+  .navbar a:not(:first-child) {
+    display: none;
+  }
   .navbar a.icon {
     float: right;
     display: block;
@@ -527,16 +468,14 @@ input[type="submit"]:hover
   .navbar.responsive .icon {
     position: absolute;
     right: 0;
-    bottom:0;
+    bottom: 0;
   }
   .navbar.responsive a {
     float: none;
     display: block;
     text-align: left;
   }
-
 }
-
 
 /* New Navigation*/
 
@@ -572,8 +511,7 @@ input[type="submit"]:hover
   justify-content: space-between;
   height: 64px;
   background-color: #1b1815;
-  color:antiquewhite;
-  
+  color: antiquewhite;
 }
 .wordmark {
   display: inline-flex;
@@ -594,28 +532,27 @@ input[type="submit"]:hover
 
 .wordmark img:hover {
   filter: invert(1);
-  
 }
 
 .nav-links {
-  color:#F4F0EB;
+  color: #f4f0eb;
   font-family: "Bricolage Grotesque", sans-serif;
   font-size: 18px;
   padding: 12px;
   display: flex;
   align-items: center;
-  gap: 12px;     
+  gap: 12px;
 }
 
-a.nav-links:link, a.nav-links:visited
-{
-  color:#F4F0EB;
+a.nav-links:link,
+a.nav-links:visited {
+  color: #f4f0eb;
 }
 
 .nav-links > a:not(.button):hover {
   text-decoration: underline;
   text-underline-offset: 14px;
-  text-decoration-color:#ffc515;
+  text-decoration-color: #ffc515;
 }
 
 @media (max-width: 734px) {
@@ -627,63 +564,53 @@ a.nav-links:link, a.nav-links:visited
   }
 }
 
-a.arttitle:link
-{
-color: #1b1815;
+a.arttitle:link {
+  color: #1b1815;
 }
 
-a.arttitle:hover
-{
-text-decoration: underline;
-text-underline-offset: 20px;
-text-decoration-color:#ffc515;
-
+a.arttitle:hover {
+  text-decoration: underline;
+  text-underline-offset: 20px;
+  text-decoration-color: #ffc515;
 }
 
-a.arttitlemenu:link
-{
-font-family: "Bricolage Grotesque", sans-serif;
-font-size: 16px;
-font-weight: 400;
-color: #1b1815;
-float:right;
+a.arttitlemenu:link {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #1b1815;
+  float: right;
 }
 
-a.arttitlemenu:hover
-{
-text-decoration: underline;
-text-underline-offset: 20px;
-text-decoration-color:#ffc515;
-
+a.arttitlemenu:hover {
+  text-decoration: underline;
+  text-underline-offset: 20px;
+  text-decoration-color: #ffc515;
 }
 
-.tooltipedit
-{
+.tooltipedit {
   font-size: 18px;
   letter-spacing: -1px;
 }
 
 .tooltipedit img {
   text-decoration: none;
-  
 }
 
 .tooltipedit img:hover {
-  border-color: #ffc515;  
+  border-color: #ffc515;
 }
 
-a.tooltipedit:link{
-    color: #1b1815;
+a.tooltipedit:link {
+  color: #1b1815;
 }
 
-a.tooltipedit:hover
-{
-    text-decoration: underline;
-    text-underline-offset: 14px;
-    text-decoration-color:#ffc515;
+a.tooltipedit:hover {
+  text-decoration: underline;
+  text-underline-offset: 14px;
+  text-decoration-color: #ffc515;
 }
 
-a.delactive:hover
-{
+a.delactive:hover {
   cursor: not-allowed;
 }
