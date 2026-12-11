@@ -32,12 +32,6 @@ ALLOWED_HOSTS = [
     'asimpleblog-version-2-n9xyqzrai-rajesh-a5be.vercel.app'
     ]
 
-CSRF_TRUSTED_ORIGINS = [
-    'http://localhost:8000',
-]
-
-
-
 # Application definition
 
 INSTALLED_APPS = [
