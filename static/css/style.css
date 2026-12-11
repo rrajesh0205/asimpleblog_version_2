@@ -567,8 +567,7 @@ a.tooltipdelete:hover span, a.tooltipdelete:focus span {
   height: 200px;*/
   cursor: pointer;
   width: 50%;
-  
-  border: 10px solid white; 
+    border: 10px solid white; 
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);

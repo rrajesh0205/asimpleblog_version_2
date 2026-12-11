@@ -257,6 +257,18 @@ p {
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
   -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
+  background:
+    linear-gradient(#1b1815, #1b1815) left top / 35px 2px no-repeat,
+        linear-gradient(#1b1815, #1b1815) left top / 2px 35px no-repeat,
+
+        linear-gradient(#1b1815, #1b1815) right top / 35px 2px no-repeat,
+        linear-gradient(#1b1815, #1b1815) right top / 2px 35px no-repeat,
+
+        linear-gradient(#1b1815, #1b1815) left bottom / 35px 2px no-repeat,
+        linear-gradient(#1b1815, #1b1815) left bottom / 2px 35px no-repeat,
+
+        linear-gradient(#1b1815, #1b1815) right bottom / 35px 2px no-repeat,
+        linear-gradient(#1b1815, #1b1815) right bottom / 2px 35px no-repeat;
 }
 
 .popup
@@ -285,15 +297,15 @@ p {
     margin: 0 auto; 
     font-family: "Bricolage Grotesque", sans-serif;
     font-size: 24px;
-    box-sizing: content-box;
-    padding: 100px; 
+    box-sizing: border-box;
+    padding: 5%; 
     border: 1rem solid white; 
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -moz-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39); 
     -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.39);
-    background:#DED6C1;
+    /*background:#DED6C1;*/
     color: #1b1815;
-        /*background:
+        background:
     linear-gradient(#1b1815, #1b1815) left top / 35px 2px no-repeat,
         linear-gradient(#1b1815, #1b1815) left top / 2px 35px no-repeat,
 
@@ -305,7 +317,7 @@ p {
 
         linear-gradient(#1b1815, #1b1815) right bottom / 35px 2px no-repeat,
         linear-gradient(#1b1815, #1b1815) right bottom / 2px 35px no-repeat;
-*/
+
 }
 
 .artbody{
