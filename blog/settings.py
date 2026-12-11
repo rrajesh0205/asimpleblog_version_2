@@ -89,7 +89,6 @@ DATABASES = {
         'USER': 'postgres',
         'PASSWORD': 'Longines2',
         'HOST': 'localhost',
-        'PORT': '5432'
     }
 }
 
