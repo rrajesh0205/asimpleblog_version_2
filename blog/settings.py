@@ -27,7 +27,9 @@ DEBUG = True
 ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
-    'asimpleblog-version-2new.vercel.app'
+    'asimpleblog-version-2new.vercel.app',
+    'asimpleblog-version-2-j9w4rfiwb-rajesh-a5be.vercel.app',
+    
     ]
 
 CSRF_TRUSTED_ORIGINS = [
