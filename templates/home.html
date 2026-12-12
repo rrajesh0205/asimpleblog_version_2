@@ -13,13 +13,12 @@
 
 <header class="site-header">
       <nav class="nav wrap" aria-label="Main navigation">
-        <a class="wordmark" href='/' aria-label="Fonting home"
-          ><img src="/static/letter-r.png" width="56" height="56" alt="" /><span class="wordmark-text"></span></a>
-        <div class="nav-links">
-          <a href='/' class="nav-links">Home.</a>
-          <a href='create' class="nav-links">Post.</a>
-          <a href='contact' title="r.rajesh@hotmail.ca" class="nav-links">Contact.</a>  
-        </div>
+        <a class="wordmark" href='/'><img src="/static/letter-r.png" width="56" height="56" alt="" /><span class="wordmark-text"></span></a>
+          <div class="nav-links">
+            <a href='/' class="nav-links">Home.</a>
+            <a href='create' class="nav-links">Post.</a>
+            <a href='contact' title="r.rajesh@hotmail.ca" class="nav-links">Contact.</a>  
+          </div>
       </nav>
       <nav> 
         <hr>  
@@ -62,30 +61,12 @@
                 <a class="tooltipedit" href="{% url 'delete' article.pk %}" > Delete this post. &nbsp; &nbsp;
                 <img src="{% static 'trash.png' %}" width = "16" height = "16"/></a>&nbsp; &nbsp;&nbsp; &nbsp;<br>
             </div>
-
-
-
-
         </div>
         <br>
         <br>
-
-
   {% endfor %}
-
-
-
 {% endblock %}
-
-
-
-
-
-
 </div>
-
-
-
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
 <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
