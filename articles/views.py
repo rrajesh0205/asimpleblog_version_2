@@ -2,8 +2,7 @@ from django.views.generic import ListView, DetailView, CreateView, UpdateView, D
 from django.urls import reverse_lazy
 from .models import Article
 from .forms import PostForm
-from django.shortcuts import render, redirect
-
+from django.shortcuts import render
 
 class ArticleListView(ListView):
     model = Article
@@ -36,4 +35,6 @@ class ArticleDelete(DeleteView):
 class ArticleAboutView(ListView):
     model = Article
     template_name = 'about.html'
-    
+
+def contact(request):
+    return render(request, 'contact.html')

@@ -1,0 +1,69 @@
+{% extends 'base.html' %} {% block content %} {% load static %}
+
+<!doctype html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="static/css/style2.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="static/css/jquery.fancybox.min.css"
+      media="screen"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="/" aria-label="Fonting home"
+          ><img src="/static/letter-r.png" width="56" height="56" alt="" /><span
+            class="wordmark-text"
+          ></span
+        ></a>
+        <div class="nav-links">
+          <a href="#" class="nav-links">Contact View.</a>
+          <a href="/" class="nav-links">Home.</a>
+        </div>
+      </nav>
+      <nav>
+        <hr />
+        <hr />
+      </nav>
+    </header>
+
+    <br />
+    <div class="article">
+      <div class="artbody">Contact</div>
+      <hr />
+      <div class="artbodynew">
+        Rajesh Ramamoorthy. <br />
+        e-mail: r.rajesh@hotmail.ca <br />
+        <a class="wordmark1" href="https://instagram.com/rrajesh.1977"><img src="/static/instagram.png" width="36" height="36" alt="" /><span class="wordmark-text"></span>
+        <a class="wordmark1" href="https://x.com/rajeshxgn/"><img src="/static/twitter.png" width="36" height="36" alt="" /><span class="wordmark-text"></span></a>
+      </div>
+      
+      <hr />
+
+      {% endblock %}
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="{% static 'jquery.fancybox.min.js' %}"></script>
+    <script src="{% static 'css/script.js' %}"></script>
+
+    <script>
+      function openNav() {
+        document.getElementById("mySidenav").style.width = "250px";
+        document.getElementById("main").style.marginLeft = "250px";
+        document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
+      }
+
+      function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+        document.getElementById("main").style.marginLeft = "0";
+        document.body.style.backgroundColor = "white";
+      }
+    </script>
+  </body>
+</html>

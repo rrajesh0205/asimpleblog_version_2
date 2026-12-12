@@ -534,6 +534,27 @@ input[type="submit"]:hover {
   filter: invert(1);
 }
 
+.wordmark1 {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.wordmark1 img {
+  /*margin-left: 5px;*/
+  border-radius: var(--r-tag);
+  /*padding: 15px;*/
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+.wordmark1 img:hover {
+  filter: invert(1);
+}
+
 .nav-links {
   color: #f4f0eb;
   font-family: "Bricolage Grotesque", sans-serif;
