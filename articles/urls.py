@@ -11,7 +11,7 @@ from articles.views import ArticleAboutView
 
 
 urlpatterns = [
-    path('', ArticleListView.as_view(), name='home'),
+    path('', ArticleListView.as_view(), name='index'),
     path('article/<int:pk>', ArticleDetailView.as_view(), name='detail'),
     path('create/', CreatePostView.as_view(), name='create'),
     path('create/<int:pk>/', ArticleUpdate.as_view(), name='article_edit'),
